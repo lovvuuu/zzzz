@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>ZD Strike Arena</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <section id="menu" class="panel">
+    <div class="brand">
+      <span class="mark">ZD</span>
+      <div>
+        <h1>ZD Strike Arena</h1>
+        <p>متصفح • منظور أول • أونلاين • روم كود</p>
+      </div>
+    </div>
+
+    <div class="notice">
+      لعبة أصلية مستوحاة من ألعاب الشوتر السريعة على المتصفح. ليست نسخة من Krunker ولا تستخدم أي أصول منها.
+    </div>
+
+    <label>اسم اللاعب</label>
+    <input id="name" maxlength="16" value="ZD Player" autocomplete="off">
+
+    <label>Room Code</label>
+    <input id="room" maxlength="16" value="ZD" autocomplete="off">
+
+    <button id="playBtn">ادخل الروم</button>
+    <button id="botBtn" class="ghost">تجربة محلية بدون أونلاين</button>
+
+    <div class="tips">
+      <b>التحكم:</b> WASD حركة • الماوس للتصويب • كلك يسار إطلاق • Shift سرعة • Enter شات • Esc خروج من الماوس
+    </div>
+  </section>
+
+  <div id="hud" class="hidden">
+    <div class="topbar">
+      <div><b id="roomLabel">ROOM</b><span id="status">Connecting...</span></div>
+      <div class="hp"><span id="hpText">100</span> HP</div>
+    </div>
+    <div id="crosshair"></div>
+    <div id="hitmarker">✦</div>
+    <div id="weapon">
+      <div class="barrel"></div>
+      <div class="body"></div>
+    </div>
+    <div id="scoreboard"></div>
+    <div id="feed"></div>
+    <div id="minimap"></div>
+    <div id="mobileControls">
+      <div class="pad"><button data-m="up">▲</button><button data-m="left">◀</button><button data-m="down">▼</button><button data-m="right">▶</button></div>
+      <button id="fireTouch">FIRE</button>
+    </div>
+    <input id="chat" maxlength="80" placeholder="اكتب رسالة واضغط Enter">
+  </div>
+
+  <script src="client.js"></script>
+</body>
+</html>

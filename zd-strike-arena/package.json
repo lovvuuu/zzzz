@@ -1,0 +1,16 @@
+{
+  "name": "zd-strike-arena",
+  "version": "1.0.0",
+  "description": "Original browser FPS arena inspired by fast movement shooters. Online rooms with pure Node.js WebSocket server.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["browser", "fps", "online", "websocket", "game"],
+  "author": "ZD",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
